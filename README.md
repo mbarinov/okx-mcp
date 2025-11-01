@@ -8,6 +8,10 @@
 
 A Model Context Protocol (MCP) server that provides access to OKX trading and portfolio management functionality. This package allows AI assistants to interact with your OKX account to retrieve portfolio information, trading positions, order history, and more.
 
+<a href="https://glama.ai/mcp/servers/@mbarinov/okx-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@mbarinov/okx-mcp/badge" alt="OKX Server MCP server" />
+</a>
+
 **This MCP server is designed with security as a top priority.** Here's what makes it safe to use:
 
 ### 🔒 **Built-in Security Features**
